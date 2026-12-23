@@ -17,10 +17,15 @@
 ---
 
 <h3 align="center">🌐 Connect with me</h3>
+
 <p align="center">
-  <a href="https://twitter.com/watra9990" target="blank">
-    <img src="https://skillicons.dev/icons?i=twitter" height="30" />
-  </a>
+  <a href="https://www.youtube.com/@Jpse7788" target="_blank">
+  <img src="https://skillicons.dev/icons?i=youtube" height="30" />
+</a>
+  <a href="https://x.com/watra9990" target="_blank">
+  <img src="https://skillicons.dev/icons?i=x" height="30" />
+</a>
+  
   <a href="https://linkedin.com/in/sinawatra-rith-91668a290/" target="blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="30" />
   </a>
