@@ -17,25 +17,27 @@
 ---
 
 <h3 align="center">🌐 Connect with me</h3>
-
 <p align="center">
+  <!-- YouTube -->
   <a href="https://www.youtube.com/@Jpse7788" target="_blank">
-  <img src="https://skillicons.dev/icons?i=youtube" height="30" />
-</a>
+    <img src="https://cdn.simpleicons.org/youtube/FF0000" height="30" />
+  </a>
+
+  <!-- X -->
   <a href="https://x.com/watra9990" target="_blank">
-  <img src="https://skillicons.dev/icons?i=x" height="30" />
-</a>
-  
-  <a href="https://linkedin.com/in/sinawatra-rith-91668a290/" target="blank">
+    <img src="https://cdn.simpleicons.org/x/000000" height="30" />
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/sinawatra-rith-91668a290/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="30" />
   </a>
 
-  <a href="https://instagram.com/watraa.aa" target="blank">
+  <!-- Instagram -->
+  <a href="https://instagram.com/watraa.aa" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" height="30" />
   </a>
-  <a href="https://www.youtube.com/@watra7788" target="blank">
-    <img src="https://skillicons.dev/icons?i=youtube" height="30" />
-  </a>
+
 </p>
 
 
